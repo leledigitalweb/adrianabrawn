@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://leledigitalweb.github.io/adrianabrown/
+Sitemap: https://leledigitalweb.github.io/adrianabrawn/
